@@ -1,3 +1,5 @@
+`timescale 1ns/1ps
+
 // 4-bit Ripple Carry Adder
 // Built by connecting four 1-bit Full Adders in a chain.
 // The carry out of each adder goes into the carry in of the next.
